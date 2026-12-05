@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CodeNova</string>
+    <string name="tagline">Code Beyond Limits.</string>
+    <string name="hero_headline">Your Ideas. Your Code. One Workspace.</string>
+    <string name="hero_description">An accessible coding workspace designed for learning, building and experimenting with multiple programming languages.</string>
+</resources>

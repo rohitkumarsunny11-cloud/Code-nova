@@ -1,0 +1,6 @@
+{
+  "name": "CodeNova",
+  "description": "Cross-platform multi-language coding IDE with offline JavaScript, HTML/CSS preview, SQLite execution, local project management, and programming academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
